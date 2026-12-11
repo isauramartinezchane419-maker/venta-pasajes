@@ -1,0 +1,120 @@
+/* =========================================================
+   TEMA DEL SISTEMA - COLOR PRINCIPAL (VIOLETA LOGIN #7367F0)
+   ========================================================= */
+
+/* 1. VARIABLE PRINCIPAL DE COLOR */
+:root, [data-theme="theme-default"] {
+    --bs-primary: #7367f0 !important; /* <--- Color principal idéntico al Login */
+    --bs-primary-rgb: 115, 103, 240 !important;
+}
+
+/* 2. OPCIÓN ACTIVA DEL MENÚ LATERAL (SIDEBAR) */
+.menu-theme .menu-inner > .menu-item.active > .menu-link,
+.menu-vertical .menu-inner > .menu-item.active > .menu-link,
+.layout-menu .menu-inner > .menu-item.active > .menu-link,
+.bg-menu-theme .menu-inner > .menu-item.active > .menu-link {
+    background: linear-gradient(72.47deg, #7367f0 0%, #9e95f5 100%) !important; /* <--- Degradado Violeta */
+    box-shadow: 0px 2px 6px rgba(115, 103, 240, 0.35) !important;
+    color: #ffffff !important;
+}
+
+.menu-theme .menu-inner > .menu-item.active > .menu-link .menu-icon,
+.menu-vertical .menu-inner > .menu-item.active > .menu-link .menu-icon {
+    color: #ffffff !important;
+}
+
+/* 3. BOTONES PRINCIPALES */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #7367f0 !important;
+    border-color: #7367f0 !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgba(115, 103, 240, 0.4) !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #655bd3 !important;
+    border-color: #655bd3 !important;
+}
+
+/* 4. FONDOS, BADGES Y TEXTOS DESTACADOS */
+.bg-primary {
+    background-color: #7367f0 !important;
+}
+
+.text-primary {
+    color: #7367f0 !important;
+}
+
+.bg-label-primary {
+    background-color: #f2f0fe !important;
+    color: #7367f0 !important;
+}
+
+.badge.bg-primary {
+    background-color: #7367f0 !important;
+}
+
+.nav-pills .nav-link.active, .nav-pills .nav-link.active:hover, .nav-pills .nav-link.active:focus {
+    background-color: #7367f0 !important;
+    color: #ffffff !important;
+}
+
+/* 5. CAMPOS DE FORMULARIO Y CASILLAS (CHECKBOX) */
+.form-check-input:checked {
+    background-color: #7367f0 !important;
+    border-color: #7367f0 !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7367f0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(115, 103, 240, 0.2) !important;
+}
+
+/* 6. LOGOTIPO SVG DEL MENÚ */
+.app-brand .app-brand-logo svg path,
+.app-brand .app-brand-logo svg {
+    fill: #7367f0 !important;
+}
+
+/* 7. REGLAS RESPONSIVAS PARA DISPOSITIVOS MÓVILES */
+@media (max-width: 767.98px) {
+    .nav-title-text {
+        font-size: 0.95rem !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 180px;
+    }
+
+    .layout-navbar {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    .card-body {
+        padding: 1.5rem 1rem !important;
+    }
+
+    .card-body svg {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    .card-body h3 {
+        font-size: 1.25rem !important;
+    }
+
+    .card-body p {
+        font-size: 0.95rem !important;
+    }
+
+    .badge {
+        font-size: 0.75rem !important;
+    }
+}
