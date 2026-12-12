@@ -107,3 +107,6 @@ Instituto de Educación Superior Tecnológico Público Espinar.
 2026
 
 Espinar – Cusco – Perú.
+
+USUARIO : admin
+CONTRASEÑA : 123456
