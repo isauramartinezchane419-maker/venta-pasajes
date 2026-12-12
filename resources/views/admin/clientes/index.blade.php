@@ -8,7 +8,7 @@
                 <div class="card-title mb-0">
                     <h5 class="card-title mb-0 fw-bold d-flex align-items-center gap-2 text-dark">
                         <i class="fas fa-users text-primary mr-2"></i>
-                        <span>clientes y pasajeros</span>
+                        <span>clientes y pasajerosñ</span>
                     </h5>
                 </div>
                 <div class="card-tools ml-auto">
